@@ -1,0 +1,13 @@
+let h1 = document.getElementById("Restaurant")
+let h2 = document.getElementById("meniu")
+let p = document.getElementById("Burger")
+let p1 = document.getElementById("Pizza")
+let p2 = document.getElementById("Salad")
+let p3 = document.getElementById("Cola")
+let p4 = document.getElementById("Address")
+
+console.log(h2)
+console.log(p)
+console.log(p1)
+console.log(p2)
+console.log(p3)
